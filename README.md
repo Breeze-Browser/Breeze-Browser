@@ -56,7 +56,7 @@ keep Breeze Browser transparent:
 
 > **Note:** because Breeze Browser is a new, independent project, a few
 > antivirus engines may occasionally flag the installer as a false positive.
-> If you have any doubts, ask us on [Discord](https://dsc.gg/Breeze-Browser)
+> If you have any doubts, ask us on [Discord](https://discord.gg/Breeze-Browser)
 > or [open an issue](../../issues).
 
 ### Verify your download
@@ -76,7 +76,7 @@ page.
 
 ## Community & Support
 
-Join our [Discord server](https://dsc.gg/Breeze-Browser) to get help,
+Join our [Discord server](https://discord.gg/Breeze-Browser) to get help,
 share feedback, suggest features, and chat with other users.
 
 Found a bug? Please [open an issue](../../issues) and include your
@@ -86,6 +86,4 @@ version and steps to reproduce it.
 
 Copyright (c) 2026 Breeze-Browser. All rights reserved.
 
-The source code is published for transparency and review only. Copying,
-modifying, redistributing, or creating derivative works is not permitted
-without prior written permission. See [LICENSE](LICENSE) for details.
+Breeze Browser is proprietary software. See [LICENSE](LICENSE) for details.
